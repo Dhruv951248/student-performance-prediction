@@ -1,0 +1,223 @@
+{
+  "dataset_summary": {
+    "raw_rows": 6607,
+    "raw_cols": 20,
+    "cleaned_rows": 6606,
+    "cleaned_cols": 20,
+    "duplicate_rows_removed": 0,
+    "invalid_target_rows_removed": 1,
+    "invalid_target_examples": [
+      {
+        "Hours_Studied": 27,
+        "Attendance": 98,
+        "Previous_Scores": 93,
+        "Exam_Score": 101
+      }
+    ],
+    "missing_target_rows_removed": 0,
+    "missing_values_original": {
+      "Teacher_Quality": 78,
+      "Parental_Education_Level": 90,
+      "Distance_from_Home": 67
+    },
+    "exam_score_stats": {
+      "mean": 67.23,
+      "median": 67.0,
+      "std": 3.87,
+      "min": 55,
+      "max": 100,
+      "q25": 65.0,
+      "q75": 69.0
+    },
+    "numeric_cohort_means": {
+      "Hours_Studied": 19.97,
+      "Attendance": 79.97,
+      "Previous_Scores": 75.07,
+      "Tutoring_Sessions": 1.49,
+      "Sleep_Hours": 7.03,
+      "Physical_Activity": 2.97
+    },
+    "numeric_cohort_mins": {
+      "Hours_Studied": 1,
+      "Attendance": 60,
+      "Previous_Scores": 50,
+      "Tutoring_Sessions": 0,
+      "Sleep_Hours": 4,
+      "Physical_Activity": 0
+    },
+    "numeric_cohort_maxs": {
+      "Hours_Studied": 44,
+      "Attendance": 100,
+      "Previous_Scores": 100,
+      "Tutoring_Sessions": 8,
+      "Sleep_Hours": 10,
+      "Physical_Activity": 6
+    },
+    "numeric_correlations": {
+      "Exam_Score": 1.0,
+      "Attendance": 0.5825,
+      "Hours_Studied": 0.4465,
+      "Previous_Scores": 0.1745,
+      "Tutoring_Sessions": 0.1538,
+      "Physical_Activity": 0.0279,
+      "Sleep_Hours": -0.0162
+    }
+  },
+  "split_info": {
+    "train_rows": 5284,
+    "test_rows": 1322,
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "features": {
+    "numeric": [
+      "Hours_Studied",
+      "Attendance",
+      "Previous_Scores",
+      "Tutoring_Sessions",
+      "Sleep_Hours",
+      "Physical_Activity"
+    ],
+    "categorical": [
+      "Motivation_Level",
+      "Access_to_Resources",
+      "Parental_Involvement",
+      "Peer_Influence"
+    ],
+    "total_selected": 10
+  },
+  "best_model": "Linear Regression",
+  "best_metrics": {
+    "model": "Linear Regression",
+    "cv_r2_mean": 0.6713,
+    "cv_r2_std": 0.0696,
+    "test_mae": 0.8094,
+    "test_rmse": 1.733,
+    "test_r2": 0.7729,
+    "test_adj_r2": 0.7712
+  },
+  "error_tolerance": {
+    "pct_within_2_marks": 97.0,
+    "pct_within_3_marks": 99.4
+  },
+  "model_comparison": [
+    {
+      "model": "Linear Regression",
+      "cv_r2_mean": 0.6713,
+      "cv_r2_std": 0.0696,
+      "test_mae": 0.8094,
+      "test_rmse": 1.733,
+      "test_r2": 0.7729,
+      "test_adj_r2": 0.7712
+    },
+    {
+      "model": "Ridge Regression",
+      "cv_r2_mean": 0.6713,
+      "cv_r2_std": 0.0696,
+      "test_mae": 0.8094,
+      "test_rmse": 1.733,
+      "test_r2": 0.7729,
+      "test_adj_r2": 0.7712
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "cv_r2_mean": 0.6364,
+      "cv_r2_std": 0.062,
+      "test_mae": 0.9238,
+      "test_rmse": 1.8304,
+      "test_r2": 0.7467,
+      "test_adj_r2": 0.7447
+    },
+    {
+      "model": "Random Forest Regressor",
+      "cv_r2_mean": 0.6217,
+      "cv_r2_std": 0.0586,
+      "test_mae": 1.0764,
+      "test_rmse": 1.9435,
+      "test_r2": 0.7144,
+      "test_adj_r2": 0.7122
+    }
+  ],
+  "full_19_feature_benchmark": {
+    "feature_count": 19,
+    "model": "Ridge Regression (All 19 Features)",
+    "test_r2": 0.825,
+    "test_mae": 0.4161,
+    "test_rmse": 1.5213
+  },
+  "feature_importance": [
+    {
+      "feature": "Attendance",
+      "value": 2.2926
+    },
+    {
+      "feature": "Hours_Studied",
+      "value": 1.7419
+    },
+    {
+      "feature": "Access_to_Resources_Low",
+      "value": -1.0469
+    },
+    {
+      "feature": "Parental_Involvement_High",
+      "value": 1.0348
+    },
+    {
+      "feature": "Access_to_Resources_High",
+      "value": 1.0338
+    },
+    {
+      "feature": "Parental_Involvement_Low",
+      "value": -1.0037
+    },
+    {
+      "feature": "Previous_Scores",
+      "value": 0.694
+    },
+    {
+      "feature": "Tutoring_Sessions",
+      "value": 0.6035
+    },
+    {
+      "feature": "Motivation_Level_High",
+      "value": 0.5661
+    },
+    {
+      "feature": "Motivation_Level_Low",
+      "value": -0.5458
+    },
+    {
+      "feature": "Peer_Influence_Negative",
+      "value": -0.5054
+    },
+    {
+      "feature": "Peer_Influence_Positive",
+      "value": 0.4975
+    },
+    {
+      "feature": "Physical_Activity",
+      "value": 0.1448
+    },
+    {
+      "feature": "Parental_Involvement_Medium",
+      "value": -0.0311
+    },
+    {
+      "feature": "Motivation_Level_Medium",
+      "value": -0.0203
+    },
+    {
+      "feature": "Access_to_Resources_Medium",
+      "value": 0.0131
+    },
+    {
+      "feature": "Sleep_Hours",
+      "value": -0.0106
+    },
+    {
+      "feature": "Peer_Influence_Neutral",
+      "value": 0.0079
+    }
+  ]
+}
